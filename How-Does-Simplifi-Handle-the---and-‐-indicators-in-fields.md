@@ -26,8 +26,8 @@
     <td>Increase</td>
     <td>Blank<br>(Contributes to Net Amount Field)</td>
     <td>Blank<br>(Takes away from Net Amount Field)</td>
-    <td>Blank</td>
-    <td></td>
+    <td>Blank<br>(Takes away from Net Amount Field)</td>
+    <td>Blank<br>(Contributes to Net Amount Field)</td>
     <td></td>
     <td></td>
   </tr>
@@ -36,7 +36,7 @@
     <td>+<br>(takes away from the Net Amount Field)</td>
     <td>+<br>(Contributes to the Net Amount Field)</td>
     <td>+<br>(Contributes to the Net Amount Field)</td>
-    <td></td>
+    <td>+<br>(Takes away from Net Amount Field)</td>
     <td></td>
     <td></td>
   </tr>
@@ -46,7 +46,7 @@
     <td>N/A or BLANK <br>(Main Transaction Type becomes Income decrease and Net Amount Field flips to - , unless transaction is linked to a bill then BLANK)</td>
     <td>N/A or BLANK <br>(Main Transaction Type becomes Income decrease and Net Amount Field flips to - , unless transaction is linked to a bill then BLANK)</td>
     <td>Blank<br>(This contributes to Net Amount Field)</td>
-    <td></td>
+    <td>Blank<br>(Takes away from Net Amount Field)</td>
     <td></td>
     <td></td>
   </tr>
@@ -55,7 +55,7 @@
     <td>N/A or BLANK <br>(Main Transaction Type becomes Income decrease and Net Amount Field flips to - , unless transaction is linked to a bill then BLANK)</td>
     <td>N/A or BLANK <br>(Main Transaction Type becomes Income decrease and Net Amount Field flips to - , unless transaction is linked to a bill then BLANK)</td>
     <td>- <br>(takes away from Net Amount Field)</td>
-    <td></td>
+    <td>-<br>(Contributes to Net Amount Field)</td>
     <td></td>
     <td></td>
   </tr>
