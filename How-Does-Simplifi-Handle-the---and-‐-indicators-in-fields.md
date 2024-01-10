@@ -1,10 +1,4 @@
 
-Main Type is defined as Income when 
-* At lease one category is income
-* and is not part of any expense series
-* and is not part of a linked transfer 
-
-
 <table>
 <thead>
   <tr>
@@ -86,3 +80,7 @@ Main Type is defined as Income when
   </tr>
 </tbody>
 </table>
+
+** Simplifi Assignes Directional indicators(+,-,blank) based on the impact(increase, decrease) and type of category impacting the Overall Transaction Type which is defined by (Net Amount Field(+,-,blank) and overall Category(Income, expense, transfer) of the transaction)
+
+** Overall Category of a transaction is defined as Income if 1) At lease one category is income 2)  Transaction is not part of any expense series 3)Transaction is not part of an linked transfer
