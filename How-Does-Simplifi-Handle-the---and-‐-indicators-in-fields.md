@@ -51,7 +51,7 @@ Main Type is defined as Income when
     <td>Increase</td>
     <td>N/A or BLANK <br>(Main Transaction Type becomes Income decrease and Net Amount Field flips to - , unless transaction is linked to a bill then BLANK)</td>
     <td>N/A or BLANK <br>(Main Transaction Type becomes Income decrease and Net Amount Field flips to - , unless transaction is linked to a bill then BLANK)</td>
-    <td></td>
+    <td>Blank<br>(This contributes to Net Amount Field)</td>
     <td></td>
     <td></td>
     <td></td>
@@ -60,7 +60,7 @@ Main Type is defined as Income when
     <td>Decrease</td>
     <td>N/A or BLANK <br>(Main Transaction Type becomes Income decrease and Net Amount Field flips to - , unless transaction is linked to a bill then BLANK)</td>
     <td>N/A or BLANK <br>(Main Transaction Type becomes Income decrease and Net Amount Field flips to - , unless transaction is linked to a bill then BLANK)</td>
-    <td></td>
+    <td>- <br>(takes away from Net Amount Field)</td>
     <td></td>
     <td></td>
     <td></td>
