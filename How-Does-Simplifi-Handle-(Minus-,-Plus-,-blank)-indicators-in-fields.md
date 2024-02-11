@@ -83,4 +83,7 @@
 </tbody>
 </table>
 
+How I a Plan to Implement the Calc Direction indicators in the power tool calc
+
+![DecisionProcessForSimplifiCalcDirection](https://github.com/BinaryBeanCounter/simplifi-power-tools/assets/155329716/e83fa7da-f77e-4e5a-9df2-cc0162401c8c)
 
